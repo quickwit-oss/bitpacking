@@ -241,7 +241,7 @@ fn criterion_benchmark_bitpacker<TBitPacker: BitPacker + 'static>(
     bitpacker: TBitPacker,
     criterion: &mut Criterion,
 ) {
-    for num_bit in [1u8, 2u8, 24u8, 31u8] {
+    for num_bit in [1u8, 2u8, 8u8, 16u8, 24u8, 31u8, 32u8] {
         let num_bits = [num_bit; NUM_BLOCKS];
         criterion.bench(
             name,
